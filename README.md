@@ -12,3 +12,4 @@ A simple task manager application built using HTML, CSS and JavaScript.
 - HTML
 - CSS
 - JavaScript
+o
